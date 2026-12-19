@@ -26,3 +26,11 @@ The separate web tool adds Traditional Chinese and English onboarding/status/rev
 The static editor is published at `/latex/` and the configured peer API is deployed at `lab-api.vocaldive.com`. The GitHub App is installed only on the owner's private example report. Live health, origin restrictions and actual GitHub source/recovery writes with stale-commit rejection passed. Interactive user OAuth and first report initialization are still pending; API-level checks do not establish the complete browser workflow.
 
 The Pages workflow rebuilds website assets and deployment changes, excluding Markdown-only documentation commits to avoid unnecessary compiler builds. Source changes in the separate Aztex repository require an intentional deployment workflow run.
+
+## Aztex onboarding update (2026-12-20)
+
+A small information button beside GitHub sign-in and repository authorization opens concise function mappings, the user/app permission intersection and an A/B private repository example. Aztex sign-in explains the three standard GitHub authorization statements and shares navigation with the report list. The list offers search, recent reports, sorting, and in-app connect/create actions. Browsers list installed private writable repositories and call GitHub directly to create a private repository; this adds no Cloudflare report endpoint or user database. The deployed App currently needs the narrow Repository creation write permission enabled before creation can be used. The UI indicates this capability rather than silently requesting broader administration access.
+
+Same-tab GitHub authorization preserves a short-lived report draft in sessionStorage. The fixed OAuth callback returns with a completion marker; the browser reloads authorized repositories before opening a previously chosen project. App installation updates additionally require the owner to enable Redirect on update in official GitHub settings. No URL parameter grants repository access.
+
+Editor backup state remains visible; sharing/history controls move to one menu. AI, compile and settings remain accessible. Traditional Chinese and English web copy were updated; native app locales remain unchanged. New component/service tests, TypeScript and production build pass. This revision has no new visual browser QA or completed real-user OAuth claim.

@@ -19,13 +19,17 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## Chronological Ledger
 
-## 2026-12-20 — Live Aztex verification and deployment efficiency
+## 2026-12-20 — Aztex onboarding, verification and deployment efficiency
 
 - Verified the deployed static editor and configured peer API. Real GitHub source
   and Yjs recovery writes passed in the private example repository, including
   rejection of a divergent stale commit without changing the report main branch.
 - Updated deployment and ownership records; interactive user OAuth and browser
   initialization remain pending.
+- Added in-app private repository selection/creation, authorization-return drafts,
+  a coherent report list and login permission explanations in the separate editor.
+  Creation needs an App permission update; installation return needs Redirect on
+  update. Refreshed C4/localization notes without changing native app strings.
 - Excluded Markdown-only updates from Pages builds to reduce unnecessary rebuilds
   of the browser compiler. The existing homepage HTML remains unchanged.
 
