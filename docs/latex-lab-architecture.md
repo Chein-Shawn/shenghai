@@ -1,4 +1,6 @@
-# VocalDive Lab web tool
+# Aztex web tool
+
+The web interface, installed app name and icons use Aztex. TeXlyre attribution, AGPL license and source links appear in About Aztex. Existing report storage identifiers remain compatible. No native app strings or screens are changed by this separate branding update.
 
 The existing homepage and native app remain unchanged. A Pages workflow fetches the separate AGPL source repository [Chein-Shawn/Aztex](https://github.com/Chein-Shawn/Aztex), builds it with pinned dependencies and adds `/latex/` to the existing `docs/` website. Corresponding modified source is included at `/latex/source.zip`.
 

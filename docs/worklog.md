@@ -36,6 +36,8 @@ important decisions live. The former free-form log is preserved unchanged in
 - Local three-origin browser tests verified edit delivery, backup handoff and an
   unsaved-exit warning using synthetic Git data. OAuth and live deployment remain
   pending; detailed evidence is in the separate source architecture document.
+- Unified the separate web tool's interface, installed name, icon and collaborator
+  labels under Aztex; retained upstream attribution and license in About Aztex.
 
 ## 2026-06-05 — Foundation, MusicXML direction, and OMR baseline research
 
