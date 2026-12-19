@@ -1,0 +1,24 @@
+# VocalDive Lab web tool
+
+The existing homepage and native app remain unchanged. A Pages workflow fetches the separate AGPL source repository [Chein-Shawn/Aztex](https://github.com/Chein-Shawn/Aztex), builds it with pinned dependencies and adds `/latex/` to the existing `docs/` website. Corresponding modified source is included at `/latex/source.zip`.
+
+## C4 review
+
+- People: report initiator and collaborators, each using GitHub sign-in and private-repository write permission.
+- Static website: the owner's GitHub Pages serves editor code, template, fonts and browser compiler assets; Actions performs deployment builds.
+- Browser: IndexedDB local copies, Yjs/WebRTC peer editing, source comparisons, Git backup creation, WASM LaTeX compilation and PDF preview.
+- Owner's Cloudflare: thin OAuth broker, authenticated connection signaling, metadata-only membership checks and signed GitHub push notifications. The deployment uses only `SignalHub`; no central report/user database.
+- User's GitHub: private report source, attachments, history and Yjs recovery checkpoints. Browsers transfer these directly to GitHub using a user access token kept only in memory.
+- Optional local helper: official Codex CLI uses the user's ChatGPT subscription, produces reviewed edits; model computation occurs at OpenAI.
+
+All browsers can save local copies and manually back up. One online browser is elected to auto-commit, with handoff after departure. Every commit checks remote versions and updates the branch without force. External differences pause backups for review. All browsers closed means no background Git worker continues. No paid TURN relay is enabled, so restrictive networks can prevent live peer editing.
+
+The app still uses owner resources for static downloads, builds, OAuth, signaling and permission verification. It does not compile user reports or proxy their assets through Cloudflare. Full ownership/privacy/limits and local versus live validation evidence: [Aztex architecture](https://github.com/Chein-Shawn/Aztex/blob/main/docs/VOCALDIVE_ARCHITECTURE.md).
+
+## Localization review
+
+The separate web tool adds Traditional Chinese and English onboarding/status/review copy while retaining upstream advanced translations. This change adds no native app screens or strings; its fourteen shipped locales and localization-free core are unchanged. The existing bilingual website is copied without editing its text.
+
+## Deployment status
+
+Configuration and local validation are prepared. GitHub App registration, Cloudflare deployment, Pages workflow activation and real-account end-to-end checks must finish before the feature can be described as live.

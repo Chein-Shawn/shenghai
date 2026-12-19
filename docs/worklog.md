@@ -19,6 +19,24 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## Chronological Ledger
 
+## 2026-12-19 — Experimental LaTeX collaboration workspace
+
+- Prepared a Pages workflow that fetches the separate `Chein-Shawn/Aztex` AGPL
+  editor source, preserves the existing website, and adds `/latex/`.
+- Added clear onboarding/report actions, Chinese guide, browser compilation labels,
+  report starter, automatic collaborative source linking, and a project-ID handoff fix.
+- Prepared the user-supplied superconductivity report as a template, retained the
+  already face-covered portrait on request, removed group/date identifiers and image
+  metadata, and bundled licensed Noto CJK fonts. Repaired an unmatched list terminator.
+- Documented C4/data flow, localization scope, AGPL source distribution, Git-backup
+  boundaries and optional local-AI integration. Native app locales/behavior are unchanged.
+- Changed the default architecture to browser-to-browser editing and direct browser
+  GitHub backup; Cloudflare handles OAuth, signaling, membership checks and push
+  notifications, without storing report documents or a user database.
+- Local three-origin browser tests verified edit delivery, backup handoff and an
+  unsaved-exit warning using synthetic Git data. OAuth and live deployment remain
+  pending; detailed evidence is in the separate source architecture document.
+
 ## 2026-06-05 — Foundation, MusicXML direction, and OMR baseline research
 
 - Established the repository, selected MusicXML as the interchange format, and
