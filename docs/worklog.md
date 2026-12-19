@@ -30,6 +30,9 @@ important decisions live. The former free-form log is preserved unchanged in
   a coherent report list and login permission explanations in the separate editor.
   Creation needs an App permission update; installation return needs Redirect on
   update. Refreshed C4/localization notes without changing native app strings.
+- Fixed report initialization failure cleanup, stage/byte/file progress, partial
+  template recovery and same-tab duplicate opening. Isolated the dashboard header
+  from inherited layout rules and added the requested Aztex Sun Stone icon.
 - Excluded Markdown-only updates from Pages builds to reduce unnecessary rebuilds
   of the browser compiler. The existing homepage HTML remains unchanged.
 
