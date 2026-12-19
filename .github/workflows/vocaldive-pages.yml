@@ -1,8 +1,8 @@
-name: Publish VocalDive and LaTeX Lab
+name: Publish VocalDive and Aztex
 on:
   push:
     branches: [main]
-    paths: ['docs/**', '.github/workflows/vocaldive-pages.yml']
+    paths: ['docs/**', '!docs/**/*.md', '.github/workflows/vocaldive-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -36,7 +36,7 @@ jobs:
       - name: Build browser compiler and report UI
         working-directory: _editor
         run: node scripts/build-vocaldive.mjs
-      - name: Preserve the existing website and add Lab
+      - name: Preserve the existing website and add Aztex
         run: |
           mkdir -p _site/latex
           cp -a docs/. _site/

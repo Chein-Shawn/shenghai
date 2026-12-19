@@ -23,4 +23,6 @@ The separate web tool adds Traditional Chinese and English onboarding/status/rev
 
 ## Deployment status
 
-Configuration and local validation are prepared. GitHub App registration, Cloudflare deployment, Pages workflow activation and real-account end-to-end checks must finish before the feature can be described as live.
+The static editor is published at `/latex/` and the configured peer API is deployed at `lab-api.vocaldive.com`. The GitHub App is installed only on the owner's private example report. Live health, origin restrictions and actual GitHub source/recovery writes with stale-commit rejection passed. Interactive user OAuth and first report initialization are still pending; API-level checks do not establish the complete browser workflow.
+
+The Pages workflow rebuilds website assets and deployment changes, excluding Markdown-only documentation commits to avoid unnecessary compiler builds. Source changes in the separate Aztex repository require an intentional deployment workflow run.

@@ -19,6 +19,16 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## Chronological Ledger
 
+## 2026-12-20 — Live Aztex verification and deployment efficiency
+
+- Verified the deployed static editor and configured peer API. Real GitHub source
+  and Yjs recovery writes passed in the private example repository, including
+  rejection of a divergent stale commit without changing the report main branch.
+- Updated deployment and ownership records; interactive user OAuth and browser
+  initialization remain pending.
+- Excluded Markdown-only updates from Pages builds to reduce unnecessary rebuilds
+  of the browser compiler. The existing homepage HTML remains unchanged.
+
 ## 2026-12-19 — Experimental LaTeX collaboration workspace
 
 - Prepared a Pages workflow that fetches the separate `Chein-Shawn/Aztex` AGPL
