@@ -28,6 +28,11 @@ important decisions live. The former free-form log is preserved unchanged in
   initialization remain pending.
 - Added in-app private repository selection/creation, authorization-return drafts,
   a coherent report list and login permission explanations in the separate editor.
+- Published Aztex at `/AzTex/` instead of `/latex/`. The old path now serves a stub
+  that unregisters its service worker, clears the stale caches and forwards the
+  query and fragment, so existing links and sign-in redirects keep working. No
+  lowercase `/aztex/` alias: it collides with `/AzTex/` on case-insensitive
+  filesystems and silently overwrote the app shell in a local dry run.
   Creation needs an App permission update; installation return needs Redirect on
   update. Refreshed C4/localization notes without changing native app strings.
 - Fixed report initialization failure cleanup, stage/byte/file progress, partial

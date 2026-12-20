@@ -38,10 +38,41 @@ jobs:
         run: node scripts/build-vocaldive.mjs
       - name: Preserve the existing website and add Aztex
         run: |
-          mkdir -p _site/latex
+          mkdir -p _site/AzTex
           cp -a docs/. _site/
-          cp -a _editor/dist/. _site/latex/
+          cp -a _editor/dist/. _site/AzTex/
           touch _site/.nojekyll
+          # Aztex moved from /latex/ to /AzTex/. Keep the old paths working, and
+          # retire the service worker that older visitors still have registered
+          # at /latex/ so they are not served the cached app shell forever.
+          # Only the old lowercase /latex/ path gets a stub. An /aztex/ alias would
+          # collide with /AzTex/ on any case-insensitive filesystem.
+          for old_path in latex; do
+            mkdir -p "_site/$old_path"
+            cat > "_site/$old_path/index.html" <<'HTML'
+          <!doctype html>
+          <html lang="zh-Hant">
+          <meta charset="utf-8">
+          <title>Aztex</title>
+          <meta name="robots" content="noindex">
+          <link rel="canonical" href="https://www.vocaldive.com/AzTex/">
+          <p>Aztex 已搬到 <a id="go" href="https://www.vocaldive.com/AzTex/">/AzTex/</a>。</p>
+          <script>
+          (async () => {
+            const target = '/AzTex/' + location.search + location.hash;
+            document.getElementById('go').href = target;
+            try {
+              const workers = await navigator.serviceWorker?.getRegistrations?.() ?? [];
+              await Promise.all(workers.filter(w => (w.scope || '').includes('/latex/')).map(w => w.unregister()));
+              const names = await caches?.keys?.() ?? [];
+              await Promise.all(names.filter(n => /aztex|texlyre/i.test(n)).map(n => caches.delete(n)));
+            } catch {}
+            location.replace(target);
+          })();
+          </script>
+          </html>
+          HTML
+          done
           du -sh _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
