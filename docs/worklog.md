@@ -36,6 +36,17 @@ important decisions live. The former free-form log is preserved unchanged in
 - Excluded Markdown-only updates from Pages builds to reduce unnecessary rebuilds
   of the browser compiler. The existing homepage HTML remains unchanged.
 
+- Added local upload-before-login drafts, four template previews, automatic compiler
+  selection/fallback and auto-compile, Git version restore/private-copy UI, and
+  clearer local AI setup/repair. Opening now uses five named steps and explicitly
+  explains the first GitHub backup, with safe retries and preserved local edits.
+- Full frontend regression passed: 114 suites / 1,279 tests, 16 skipped. Actual
+  shipped WASM compiled the full sanitized physics report to 26 pages and three
+  extra templates; a synthetic official Codex subscription repair compiled too.
+- Refreshed C4, resource ownership, localization and verification notes. New changes
+  remain local: automatic approval review hit its usage limit on an external
+  download command, so push/deployment have not been rerouted around the block.
+
 ## 2026-12-19 — Experimental LaTeX collaboration workspace
 
 - Prepared a Pages workflow that fetches the separate `Chein-Shawn/Aztex` AGPL

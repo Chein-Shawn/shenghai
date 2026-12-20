@@ -582,3 +582,8 @@ preparing, analyzing notation, reading noteheads, and building an editable score
 failure codes distinguish process exit, timeout, missing output, invalid MusicXML, and incompatible
 page merging. Daily rotating host logs live under `D:\VocalDiveOMR\state\logs`, allowing the
 scheduled worker to remain diagnosable with no PowerShell window open.
+
+
+### 2026-12-20 update - Aztex browser workflow
+
+The separate AGPL Aztex browser app adds a before-login upload/template selector and device-local IndexedDB draft store. OAuth returns to the same workflow; private report files go directly from browsers to the user's GitHub. Browser components perform automatic compiler selection/scheduling, version-history reads, guarded restore/copy, Git backup retries and local AI proposal review. Cloudflare remains the existing auth/signaling/permission service, without report storage or compilation. Four public template archives and PDF previews consume operator Pages bandwidth; private drafts, WASM computation, GitHub repository/API resources and AI subscription use belong to users. See [LaTeX architecture](latex-lab-architecture.md) for current local/live boundaries and required GitHub App settings. New Aztex copy is English/Traditional Chinese; native app locales are unchanged.

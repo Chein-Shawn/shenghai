@@ -36,3 +36,18 @@ Same-tab GitHub authorization preserves a short-lived report draft in sessionSto
 Editor backup state remains visible; sharing/history controls move to one menu. AI, compile and settings remain accessible. Traditional Chinese and English web copy were updated; native app locales remain unchanged. New component/service tests, TypeScript and production build pass. This revision has no new visual browser QA or completed real-user OAuth claim.
 
 Initialization now reports actual transfer bytes and file stages, releases only its own failed reservation, and preserves recoverable local template data. The dashboard header is constrained to its main column; the separate app icon uses an Aztex Sun Stone illustration. These add no central report storage. Traditional Chinese and English copy are updated; native app locales remain unchanged.
+
+
+## Local revision awaiting publication (2026-12-20)
+
+The new Aztex entry starts with a local upload or one of four templates, before GitHub sign-in. IndexedDB retains source/binary draft files on the user's device; sessionStorage retains only the draft pointer and workflow intent. The browser resumes the same report/name/repository after authorization. Creating a repository or version copy still needs the GitHub App creation permission; installation updates also need Redirect on update. These settings remain owner prerequisites, not a new central database.
+
+Opening reports now shows five steps and actual current-step transfers. First setup says “首次開啟報告，正在備份至 GitHub”; normal opening reads/restores and verifies versions. Elapsed seconds are removed. Git backup retries internal-only races safely, protects real report changes, and never forces branch updates.
+
+Browser components now include StartReport/ReportDraft, AutomaticLaTeXCompiler/AutoCompileScheduler, ReportHistoryPanel/versionService and AIGuide. Automatic compilation uses live text, respects explicitly selected engines and root TeX directives, and retries compatible engines only when appropriate. Version history reads author/time from GitHub; restoration appends a commit, while copying creates a separate private repository without replaying the original CRDT history. Direct AI pairing supports the user's local official Codex; Claude Code uses local files/import review.
+
+C4 review: these are browser-side components. Static public templates/previews increase Pages download/storage resources; compilation, draft storage, text merging and Git snapshot creation use user devices, report history uses their GitHub, and model inference uses their AI subscription. No CF report storage, server compilation, user table, Vercel service or server-side scheduled backup was added.
+
+Localization review: new Aztex flows and error/progress text are updated in English and Traditional Chinese. Native VocalDive UI and its fourteen locales are unchanged. Full local frontend tests passed (114 suites, 1,279 tests; 16 skipped); actual shipped WASM compiled the sanitized full report into 26 pages and all three extra templates. A synthetic repair with the actual Codex subscription compiled successfully. These do not substitute for live user OAuth, current browser UI or three physical devices.
+
+Newest changes are local. Last confirmed live frontend is d9557aa, Pages run 50517276323. An external download command was not executed because automatic approval review reached its usage limit; publication has not been rerouted around that block. Detailed current evidence is in the editor's docs/VALIDATION.md.
