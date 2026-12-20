@@ -28,6 +28,9 @@ important decisions live. The former free-form log is preserved unchanged in
   initialization remain pending.
 - Added in-app private repository selection/creation, authorization-return drafts,
   a coherent report list and login permission explanations in the separate editor.
+- Published the AI drawer's two-part replies and the richer request context
+  (editor `0390735`). A commit here is what makes the deploy take, for the
+  reason recorded immediately below.
 - Pages reported a successful deployment that never replaced the live content.
   Every `workflow_dispatch` run builds the same `shenghai` commit, and
   `actions/deploy-pages` uses that commit SHA as the deployment id, so a second
