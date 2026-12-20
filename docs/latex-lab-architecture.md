@@ -38,7 +38,7 @@ Editor backup state remains visible; sharing/history controls move to one menu. 
 Initialization now reports actual transfer bytes and file stages, releases only its own failed reservation, and preserves recoverable local template data. The dashboard header is constrained to its main column; the separate app icon uses an Aztex Sun Stone illustration. These add no central report storage. Traditional Chinese and English copy are updated; native app locales remain unchanged.
 
 
-## Local revision awaiting publication (2026-12-20)
+## Published revision 084aaf4 (2026-12-20)
 
 The new Aztex entry starts with a local upload or one of four templates, before GitHub sign-in. IndexedDB retains source/binary draft files on the user's device; sessionStorage retains only the draft pointer and workflow intent. The browser resumes the same report/name/repository after authorization. Creating a repository or version copy still needs the GitHub App creation permission; installation updates also need Redirect on update. These settings remain owner prerequisites, not a new central database.
 
@@ -50,4 +50,4 @@ C4 review: these are browser-side components. Static public templates/previews i
 
 Localization review: new Aztex flows and error/progress text are updated in English and Traditional Chinese. Native VocalDive UI and its fourteen locales are unchanged. Full local frontend tests passed (114 suites, 1,279 tests; 16 skipped); actual shipped WASM compiled the sanitized full report into 26 pages and all three extra templates. A synthetic repair with the actual Codex subscription compiled successfully. These do not substitute for live user OAuth, current browser UI or three physical devices.
 
-Newest changes are local. Last confirmed live frontend is d9557aa, Pages run 50517276323. An external download command was not executed because automatic approval review reached its usage limit; publication has not been rerouted around that block. Detailed current evidence is in the editor's docs/VALIDATION.md.
+Frontend 084aaf4 is published through Pages run 50566918545; source checks passed in run 50566910119. Live HTTP checks confirmed the new HTML/bundle, first-backup wording, step counter, template/history resources, icons and all four preview URLs. Homepage HTML is unchanged. The earlier approval-review usage block was cleared for this authorized publication; no alternate bypass was used. Interactive browser OAuth/report verification remains pending. Detailed evidence is in the editor's docs/VALIDATION.md.

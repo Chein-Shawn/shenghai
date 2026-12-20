@@ -47,6 +47,11 @@ important decisions live. The former free-form log is preserved unchanged in
   remain local: automatic approval review hit its usage limit on an external
   download command, so push/deployment have not been rerouted around the block.
 
+- Published editor 084aaf4 after the review-service usage block cleared. GitHub
+  checks 50566910119 and Pages run 50566918545 succeeded. Live HTTP checks verified
+  new workflow copy/assets, PNG icons and four previews; homepage digest stayed
+  unchanged. App creation permission and interactive browser checks remain pending.
+
 ## 2026-12-19 — Experimental LaTeX collaboration workspace
 
 - Prepared a Pages workflow that fetches the separate `Chein-Shawn/Aztex` AGPL
