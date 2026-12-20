@@ -591,3 +591,7 @@ The separate AGPL Aztex browser app adds a before-login upload/template selector
 ### Aztex local-first editing update (2026-12-20)
 
 Aztex no longer requires sign-in before editing. Persistent device drafts and Yjs snapshots are separate from GitHub backup; source-first templates and CodeMirror visual projections open before background WASM PDF work. Personal AI remains behind a localhost origin/token boundary using official tools or the user's chosen API. Embedded draw.io saves report assets; ephemeral WebRTC voice uses existing authenticated signaling, without server recording or TURN. These browser components add no central report database or operator inference service. Resource ownership, actual QA and required GitHub App permission approval are recorded in the separate source docs and [LaTeX architecture](latex-lab-architecture.md). No native product locale/core changes.
+
+## Separate Aztex browser workspace (2026-12-21)
+
+Aztex's editor shell now lays out the file/source/PDF controller and personal-AI review dock within one viewport owner. Viewport-bound secondary menus retain nested dialogs; narrow screens switch panels instead of overlaying controls. All editing, TeX/PDF rendering and rule-based repairs remain client-side. Report storage remains the user's private GitHub; operator Pages/Cloudflare responsibilities do not expand. See [Aztex architecture](latex-lab-architecture.md#workspace-interface-review-2026-12-21) for the component and localization review. Native VocalDive containers and localization-free core are unaffected.

@@ -19,6 +19,15 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## Chronological Ledger
 
+## 2026-12-21 — Aztex workspace and public feature comparison
+
+- Release source: `Chein-Shawn/Aztex` commit `3b675ae`; this site revision provides a fresh Pages deployment identity.
+
+- Rebuilt the separate editor's source/PDF/AI layout with bounded menus and mobile panel switching; fixed footer styles leaking into AI review actions and generated plugins dropping error-repair controls.
+- Rewrote About around six concrete benefits and thirteen comparison topics; the home account area shows connection status rather than a name. Removed routine file-sync toggle notifications.
+- C4 and localization review: browser-only components, en/zh-Hant updates, unchanged native app and original homepage. No new operator storage, AI inference or media relay.
+- Frontend: 131 suites / 1,371 tests passed, with 4 suites / 16 upstream skips. Actual browser flow: synthetic table error, review, apply, successful PDF at 390px; 1280px/1600px and small-window checks. Personal AI account/device validation remains separate.
+
 ## 2026-12-20 — Aztex onboarding, verification and deployment efficiency
 
 - Verified the deployed static editor and configured peer API. Real GitHub source
