@@ -28,6 +28,13 @@ important decisions live. The former free-form log is preserved unchanged in
   initialization remain pending.
 - Added in-app private repository selection/creation, authorization-return drafts,
   a coherent report list and login permission explanations in the separate editor.
+- Pages reported a successful deployment that never replaced the live content.
+  Every `workflow_dispatch` run builds the same `shenghai` commit, and
+  `actions/deploy-pages` uses that commit SHA as the deployment id, so a second
+  run on an unchanged `shenghai` tree is accepted and reported successful in
+  about five seconds without publishing the new artifact. Only the editor repo
+  had changed. A deploy that must pick up new editor code therefore needs a new
+  commit here too; this entry is that commit.
 - Published Aztex at `/AzTex/` instead of `/latex/`. The old path now serves a stub
   that unregisters its service worker, clears the stale caches and forwards the
   query and fragment, so existing links and sign-in redirects keep working. No
