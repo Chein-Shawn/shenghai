@@ -28,6 +28,9 @@ important decisions live. The former free-form log is preserved unchanged in
   initialization remain pending.
 - Added in-app private repository selection/creation, authorization-return drafts,
   a coherent report list and login permission explanations in the separate editor.
+- Published the no-install Codex route (editor `HEAD`): the ChatGPT app already
+  carries the Codex CLI and a Node runtime, so the helper starts from a shortcut
+  with nothing downloaded and no Terminal.
 - Published the AI drawer's two-part replies and the richer request context
   (editor `0390735`). A commit here is what makes the deploy take, for the
   reason recorded immediately below.
