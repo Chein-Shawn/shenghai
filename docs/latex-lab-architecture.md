@@ -63,3 +63,9 @@ Local checks: 17 PeerReport regressions and 1,282 full frontend tests passed (16
 
 
 HTTP-cache correction 39e91e0 is published: source CI run 50568031828 and Pages run 50568046440 succeeded. Live assets were checked for no-store API fetches, explicit non-fast-forward retry and the owner-only App-setting guidance. Homepage digest stayed unchanged. Interactive browser retry is still required to confirm the user's session; App creation permission remained disabled at the last public App check.
+
+## Anonymous workspace, visual editing and personal AI (2026-12-20)
+
+The separate Aztex source now supports persistent anonymous drafts, source-first templates, partial visual rendering, mobile workspace tabs, reviewed multi-provider AI, embedded diagrams and ephemeral direct voice. GitHub is connected only for backup/collaboration. The operator still serves assets and handles OAuth/signaling/permissions; devices perform editing, compilation and peer media, and private GitHub stores reports and recovery states. No operator AI quota or TURN relay is added. See the source repository's `docs/IMPLEMENTATION_2026-12-20.md` and `docs/PROGRESS.md` for limits and actual validation.
+
+C4 review: the browser adds local draft/snapshot, visual projection, local AI connector, draw.io and RTC components. Unknown LaTeX remains source; native CLI credentials stay with official tools. Media is not persisted. Locale review: new Aztex copy uses English/Traditional Chinese with English fallback for upstream optional locales; no original website/native strings or native core are modified. The current App still needs the owner-approved repository-creation capability before in-app creation works for new accounts. Local QA is not a claim of deployment or cross-network voice reliability.

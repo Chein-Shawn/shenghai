@@ -64,6 +64,10 @@ important decisions live. The former free-form log is preserved unchanged in
   homepage remained unchanged. User browser retry and App creation consent remain
   separate checks.
 
+- Reviewed the separate AGPL editor's anonymous draft, source-first template, partial visual editor, mobile layout, reviewed AI, diagram and direct voice data flows.
+- Updated C4/resource ownership and localization scope; no native app or original website copy changes.
+- Source-side tests and deployment outcomes are tracked separately; a local build is not considered live publication. New GitHub repository creation still requires owner-approved App capability.
+
 ## 2026-12-19 — Experimental LaTeX collaboration workspace
 
 - Prepared a Pages workflow that fetches the separate `Chein-Shawn/Aztex` AGPL
