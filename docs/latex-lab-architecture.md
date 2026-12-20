@@ -60,3 +60,6 @@ A read-only example-repository diagnostic confirmed that GitHub ref GET response
 C4 review: only browser-side GitHubClient/PeerReport consistency changed. Existing call timing remains; actual GitHub API requests can increase because the browser no longer suppresses them through HTTP caching. No extra CF storage, service or polling was added. Localization review: English/Traditional Chinese permission help maps Repository creation to new private reports/copies and distinguishes developer App configuration from end-user installation consent. The site owner gets direct App-setting and installation-update links. Native app strings are unchanged.
 
 Local checks: 17 PeerReport regressions and 1,282 full frontend tests passed (16 skipped); TypeScript passed. Browser OAuth/retry remains interactive validation, separate from the cache reproduction.
+
+
+HTTP-cache correction 39e91e0 is published: source CI run 50568031828 and Pages run 50568046440 succeeded. Live assets were checked for no-store API fetches, explicit non-fast-forward retry and the owner-only App-setting guidance. Homepage digest stayed unchanged. Interactive browser retry is still required to confirm the user's session; App creation permission remained disabled at the last public App check.

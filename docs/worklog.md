@@ -59,6 +59,11 @@ important decisions live. The former free-form log is preserved unchanged in
   consent. Full regression: 1,282 passed / 16 skipped; no demo report files changed
   by read-only diagnostics. Refreshed C4 and English/Traditional Chinese review.
 
+- Published cache fix 39e91e0: source CI 50568031828 and Pages 50568046440
+  succeeded. Verified live no-store requests/retry code and owner-only setup copy;
+  homepage remained unchanged. User browser retry and App creation consent remain
+  separate checks.
+
 ## 2026-12-19 — Experimental LaTeX collaboration workspace
 
 - Prepared a Pages workflow that fetches the separate `Chein-Shawn/Aztex` AGPL
