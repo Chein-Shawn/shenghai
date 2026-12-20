@@ -52,6 +52,13 @@ important decisions live. The former free-form log is preserved unchanged in
   new workflow copy/assets, PNG icons and four previews; homepage digest stayed
   unchanged. App creation permission and interactive browser checks remain pending.
 
+- Reproduced first-backup 422 through the real frontend GitHub client with a
+  cache-preserving transport. Disabled API HTTP caching and added bounded retry
+  for explicit non-fast-forward rejection; other validation errors remain visible.
+  Updated permission guidance to distinguish site-owner configuration from user
+  consent. Full regression: 1,282 passed / 16 skipped; no demo report files changed
+  by read-only diagnostics. Refreshed C4 and English/Traditional Chinese review.
+
 ## 2026-12-19 — Experimental LaTeX collaboration workspace
 
 - Prepared a Pages workflow that fetches the separate `Chein-Shawn/Aztex` AGPL
