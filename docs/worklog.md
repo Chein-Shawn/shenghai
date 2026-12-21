@@ -21,10 +21,11 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## 2026-12-21 — Aztex workspace and public feature comparison
 
+- Aligned the homepage AI guide and editor service cards; the homepage can connect first and reuse the same tab authorization when opening a report.
 - Replaced installer-first AI onboarding with available browser AI or official OpenRouter OAuth; free router only, user-owned inference resources and tab-scoped credentials. Local native tools are optional.
 - Actual Gemini Nano repair → reviewed single-line edit → successful WASM PDF passed in anonymous Chrome. User-approved free cloud OAuth, real synthetic repair through PDF, reload reuse and cancellation passed. No-card alternatives were checked against current official docs; note headings use neutral language. C4/localization reviews updated; full frontend checks recorded in separate source docs.
 
-- Release source: `Chein-Shawn/Aztex` commit `bd07cd5` (follows verified AI release `510f0aa`); this site revision provides a fresh Pages deployment identity.
+- Release source: `Chein-Shawn/Aztex` latest no-helper guide revision (follows verified AI release `510f0aa`); this site revision provides a fresh Pages deployment identity.
 
 - Rebuilt the separate editor's source/PDF/AI layout with bounded menus and mobile panel switching; fixed footer styles leaking into AI review actions and generated plugins dropping error-repair controls.
 - Rewrote About around six concrete benefits and thirteen comparison topics; the home account area shows connection status rather than a name. Removed routine file-sync toggle notifications.
