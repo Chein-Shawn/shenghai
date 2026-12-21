@@ -77,3 +77,10 @@ C4 review: the separate Aztex browser now owns a header/status/workspace/footer 
 Localization review: the web editor's new English and Traditional Chinese copy includes the About feature matrix, connection/review tabs and small-screen button labels. Upstream optional locales use English fallback. Original VocalDive pages, native fourteen-language resources and localization-free core are unchanged. The About page emphasizes verified advantages and links official comparator features; it does not assert an unmeasured speed lead.
 
 Tests: 131 frontend suites / 1,371 tests passed, with inherited 4 suites / 16 tests skipped. Actual 390px browser flow repaired a synthetic missing-package table through review and produced a PDF. This is a rule-fix integration check, not proof of every personal AI service or physical mobile device. No extra server storage, inference quota or media relay is introduced.
+
+
+## No-helper AI connection review (2026-12-21)
+
+C4: Aztex browser chooses the on-device Chrome Prompt API when available, or direct browser OAuth PKCE plus `openrouter/free`. A same-origin callback relays only a one-use code/state back to the still-open report. Keys are held in the user tab sessionStorage for eight hours; no operator AI proxy, quota, credential database or Git credential backup. Local native-tool helpers remain optional. Free cloud source/log transmission is disclosed before requests, and no paid fallback is configured.
+
+Actual Chrome test repaired a synthetic mathematical command through review/apply and successful browser PDF compilation. Official OpenRouter sign-up opens and cancellation preserves the report; account creation, consent and a real cloud inference remain unverified. New English/Traditional Chinese UI is reviewed; optional editor locales retain English fallback. Original VocalDive app languages and homepage are unchanged. See the separate editor's `docs/AI_CONNECTIONS_2026-12-21.md` for research and evidence.

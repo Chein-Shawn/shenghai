@@ -595,3 +595,10 @@ Aztex no longer requires sign-in before editing. Persistent device drafts and Yj
 ## Separate Aztex browser workspace (2026-12-21)
 
 Aztex's editor shell now lays out the file/source/PDF controller and personal-AI review dock within one viewport owner. Viewport-bound secondary menus retain nested dialogs; narrow screens switch panels instead of overlaying controls. All editing, TeX/PDF rendering and rule-based repairs remain client-side. Report storage remains the user's private GitHub; operator Pages/Cloudflare responsibilities do not expand. See [Aztex architecture](latex-lab-architecture.md#workspace-interface-review-2026-12-21) for the component and localization review. Native VocalDive containers and localization-free core are unaffected.
+
+
+## No-helper AI connection review (2026-12-21)
+
+C4: Aztex browser chooses the on-device Chrome Prompt API when available, or direct browser OAuth PKCE plus `openrouter/free`. A same-origin callback relays only a one-use code/state back to the still-open report. Keys are held in the user tab sessionStorage for eight hours; no operator AI proxy, quota, credential database or Git credential backup. Local native-tool helpers remain optional. Free cloud source/log transmission is disclosed before requests, and no paid fallback is configured.
+
+Actual Chrome test repaired a synthetic mathematical command through review/apply and successful browser PDF compilation. Official OpenRouter sign-up opens and cancellation preserves the report; account creation, consent and a real cloud inference remain unverified. New English/Traditional Chinese UI is reviewed; optional editor locales retain English fallback. Original VocalDive app languages and homepage are unchanged. See the separate editor's `docs/AI_CONNECTIONS_2026-12-21.md` for research and evidence.

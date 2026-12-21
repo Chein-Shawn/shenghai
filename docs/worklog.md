@@ -21,7 +21,10 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## 2026-12-21 — Aztex workspace and public feature comparison
 
-- Release source: `Chein-Shawn/Aztex` commit `3b675ae`; this site revision provides a fresh Pages deployment identity.
+- Replaced installer-first AI onboarding with available browser AI or official OpenRouter OAuth; free router only, user-owned inference resources and tab-scoped credentials. Local native tools are optional.
+- Actual Gemini Nano repair → reviewed single-line edit → successful WASM PDF passed in anonymous Chrome. Free cloud official sign-up and cancel tested; new account consent and real cloud inference remain pending. C4/localization reviews updated; full frontend checks recorded in separate source docs.
+
+- Release source: `Chein-Shawn/Aztex` commit `510f0aa` (supersedes workspace release `3b675ae`); this site revision provides a fresh Pages deployment identity.
 
 - Rebuilt the separate editor's source/PDF/AI layout with bounded menus and mobile panel switching; fixed footer styles leaking into AI review actions and generated plugins dropping error-repair controls.
 - Rewrote About around six concrete benefits and thirteen comparison topics; the home account area shows connection status rather than a name. Removed routine file-sync toggle notifications.
