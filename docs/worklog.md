@@ -27,6 +27,9 @@ important decisions live. The former free-form log is preserved unchanged in
 - Combined project chat and team voice into one closable Chat window, added image previews when hovering an included figure, and kept the bibliography cleanup options closed until requested.
 - C4 review: added the engine mirror to the architecture entry; chat and voice keep their existing peer-to-peer data flow. Localization review: new Aztex copy ships in English and Traditional Chinese, with English fallback elsewhere; no website or native app strings changed. A two-person voice call has not been retested.
 - Fixed long bibliography files being cut off without a scrollbar. Layout only; no data flow or user-facing copy changed.
+- Rebuilt the Aztex AI panel as one path (fix, compare, apply) with a guide to a free Gemini key in a floating window. Removed the browser extension, the Mac helper and the Shortcuts route. Checked in Chrome from a failed compile to a PDF with canned Gemini replies; Google itself answered only a made-up key. A real key has not been retested on this version.
+- Added previews when hovering pictures and PDFs in the file list, a context menu in bibliography files, one tab per file, and working dialogs on the Aztex home page.
+- C4 review: the browser-to-Gemini call and key storage are added to the architecture entries. Localization review: new Aztex copy ships in English and Traditional Chinese; no website or native app strings changed.
 
 ## 2026-12-21 — Aztex workspace and public feature comparison
 
