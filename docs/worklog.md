@@ -26,6 +26,9 @@ important decisions live. The former free-form log is preserved unchanged in
 - Deleting a file takes one step and can be undone, and archives exported by Aztex can be uploaded again.
 - Verified with the production bundle in a browser against a stand-in GitHub, plus the full test suite. Interrupted setup with a real GitHub account is still unverified.
 - C4 review: no new container. Unchanged GitHub files are now kept in the browser's own storage and cleared at sign-out. Localization review: new Aztex text ships in English and Traditional Chinese; no website or native app strings changed.
+- Released `4eb93af`. Every error and warning in the Aztex problem list opens the file and line it is about, and one button repairs all of them: certain mistakes are corrected in the browser, the rest go to the reader's own AI, and the result is compiled on a copy before it is shown. Each change carries its reason and can be left out on its own; missing pictures get an upload button.
+- Verified with 21 deliberately broken reports compiled by the real engine and with the production bundle in a browser, using canned AI answers. The complete path with a real Gemini key is still unverified.
+- C4 review for the repair: no new container or data flow; the report text, problem list and file names go straight from the browser to the AI service the reader connected, as before. Localization review: new Aztex text ships in English and Traditional Chinese; no website or native app strings changed.
 
 ## 2026-12-23 — Aztex documentation checkpoint
 
