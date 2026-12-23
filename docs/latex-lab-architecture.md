@@ -2,7 +2,9 @@
 
 The web interface, installed app name and icons use Aztex. TeXlyre attribution, AGPL license and source links appear in About Aztex. Existing report storage identifiers remain compatible. No native app strings or screens are changed by this separate branding update.
 
-The existing homepage and native app remain unchanged. A Pages workflow fetches the separate AGPL source repository [Chein-Shawn/Aztex](https://github.com/Chein-Shawn/Aztex), builds it with pinned dependencies and adds `/latex/` to the existing `docs/` website. Corresponding modified source is included at `/latex/source.zip`.
+The existing VocalDive homepage and native app remain unchanged. A Pages workflow fetches the separate AGPL source repository [Chein-Shawn/Aztex](https://github.com/Chein-Shawn/Aztex), builds it with pinned dependencies and adds `/AzTex/` to the existing `docs/` website. `/latex/` redirects to the current path. Corresponding modified source is included at `/AzTex/source.zip`.
+
+**Current documentation checkpoint (2026-12-23):** the last verified live release is editor `b540262`, site `6df0441` from 2026-12-21. The 2026-12-23 work aligns documentation only; no new deployment or browser test is claimed. Anonymous editing comes before GitHub sign-in; GitHub is connected for private backup and collaboration. Actual Chrome on-device and user-approved OpenRouter free-model repairs passed reviewed apply through successful browser PDF compilation on synthetic LaTeX. Gemini/Groq free options were researched and origin-preflighted, but have no shipped direct connection or real inference validation. See the dated sections below for historical checkpoints and [AI validation details](https://github.com/Chein-Shawn/Aztex/blob/main/docs/AI_CONNECTIONS_2026-12-21.md).
 
 ## C4 review
 
@@ -11,7 +13,7 @@ The existing homepage and native app remain unchanged. A Pages workflow fetches 
 - Browser: IndexedDB local copies, Yjs/WebRTC peer editing, source comparisons, Git backup creation, WASM LaTeX compilation and PDF preview.
 - Owner's Cloudflare: thin OAuth broker, authenticated connection signaling, metadata-only membership checks and signed GitHub push notifications. The deployment uses only `SignalHub`; no central report/user database.
 - User's GitHub: private report source, attachments, history and Yjs recovery checkpoints. Browsers transfer these directly to GitHub using a user access token kept only in memory.
-- Optional local helper: official Codex CLI uses the user's ChatGPT subscription, produces reviewed edits; model computation occurs at OpenAI.
+- Personal AI: the browser can use an available Chrome on-device model or connect directly to the user's OpenRouter free-model account with OAuth; no operator inference proxy or credential database is added. An optional local helper can call the user's installed Codex or other local tools.
 
 All browsers can save local copies and manually back up. One online browser is elected to auto-commit, with handoff after departure. Every commit checks remote versions and updates the branch without force. External differences pause backups for review. All browsers closed means no background Git worker continues. No paid TURN relay is enabled, so restrictive networks can prevent live peer editing.
 
@@ -23,7 +25,7 @@ The separate web tool adds Traditional Chinese and English onboarding/status/rev
 
 ## Deployment status
 
-The static editor is published at `/latex/` and the configured peer API is deployed at `lab-api.vocaldive.com`. The GitHub App is installed only on the owner's private example report. Live health, origin restrictions and actual GitHub source/recovery writes with stale-commit rejection passed. Interactive user OAuth and first report initialization are still pending; API-level checks do not establish the complete browser workflow.
+The static editor is published at `/AzTex/` and the configured peer API is deployed at `lab-api.vocaldive.com`. The GitHub App is installed on the owner's private example report. Live health, origin restrictions and actual GitHub source/recovery writes with stale-commit rejection passed. The 2026-12-20 paragraph below records the earlier onboarding state; a three-account, real-world OAuth/invitation/co-editing/backup flow still needs end-to-end validation. AI OAuth has separately passed a user-approved real test, which does not validate GitHub collaboration OAuth.
 
 The Pages workflow rebuilds website assets and deployment changes, excluding Markdown-only documentation commits to avoid unnecessary compiler builds. Source changes in the separate Aztex repository require an intentional deployment workflow run.
 

@@ -19,6 +19,11 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## Chronological Ledger
 
+## 2026-12-23 — Aztex documentation checkpoint
+
+- Aligned the Aztex architecture entry with the already verified `b540262` editor and `6df0441` site release: `/AzTex/` is the current path, `/latex/` redirects, anonymous editing precedes GitHub sign-in, and Chrome/OpenRouter AI routes have real synthetic repair-to-PDF evidence.
+- Kept unverified work explicit: three-account GitHub collaboration, other devices and free Gemini/Groq direct inference remain open. This is documentation only; no new product behavior, C4 data flow or localized user-facing copy changed, and no new live test is claimed.
+
 ## 2026-12-21 — Aztex workspace and public feature comparison
 
 - Aligned the homepage AI guide and editor service cards; the homepage can connect first and reuse the same tab authorization when opening a report.
