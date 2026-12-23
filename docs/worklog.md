@@ -19,6 +19,14 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## Chronological Ledger
 
+## 2026-12-24 — Aztex fixes for opening, deleting and PDF jumps
+
+- Released `b36bfe4`. A report whose setup was interrupted resumes at once instead of asking for a ten-minute wait, opening can be cancelled, and retrying can no longer place a sample report in someone's repository. Signing in shows a checking state instead of the template page.
+- Double-clicking the PDF now lands on the clicked words: the page margin recorded by XeLaTeX was ignored before. In a 29-page report, 392 of 392 sampled places were correct, against none before.
+- Deleting a file takes one step and can be undone, and archives exported by Aztex can be uploaded again.
+- Verified with the production bundle in a browser against a stand-in GitHub, plus the full test suite. Interrupted setup with a real GitHub account is still unverified.
+- C4 review: no new container. Unchanged GitHub files are now kept in the browser's own storage and cleared at sign-out. Localization review: new Aztex text ships in English and Traditional Chinese; no website or native app strings changed.
+
 ## 2026-12-23 — Aztex documentation checkpoint
 
 - Aligned the Aztex architecture entry with the already verified `b540262` editor and `6df0441` site release: `/AzTex/` is the current path, `/latex/` redirects, anonymous editing precedes GitHub sign-in, and Chrome/OpenRouter AI routes have real synthetic repair-to-PDF evidence.
