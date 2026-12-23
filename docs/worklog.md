@@ -23,6 +23,9 @@ important decisions live. The former free-form log is preserved unchanged in
 
 - Aligned the Aztex architecture entry with the already verified `b540262` editor and `6df0441` site release: `/AzTex/` is the current path, `/latex/` redirects, anonymous editing precedes GitHub sign-in, and Chrome/OpenRouter AI routes have real synthetic repair-to-PDF evidence.
 - Kept unverified work explicit: three-account GitHub collaboration, other devices and free Gemini/Groq direct inference remain open. This is documentation only; no new product behavior, C4 data flow or localized user-facing copy changed, and no new live test is claimed.
+- Released the faster first compile (`285d8e6`): the TeX engine now comes in checked pieces from a static Cloudflare host, with GitHub Pages as fallback. On the live site with a clean Chrome profile, the article template showed its first PDF after 27.0 and 24.5 seconds.
+- Combined project chat and team voice into one closable Chat window, added image previews when hovering an included figure, and kept the bibliography cleanup options closed until requested.
+- C4 review: added the engine mirror to the architecture entry; chat and voice keep their existing peer-to-peer data flow. Localization review: new Aztex copy ships in English and Traditional Chinese, with English fallback elsewhere; no website or native app strings changed. A two-person voice call has not been retested.
 
 ## 2026-12-21 — Aztex workspace and public feature comparison
 

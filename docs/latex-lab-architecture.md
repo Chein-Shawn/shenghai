@@ -10,6 +10,7 @@ The existing VocalDive homepage and native app remain unchanged. A Pages workflo
 
 - People: report initiator and collaborators, each using GitHub sign-in and private-repository write permission.
 - Static website: the owner's GitHub Pages serves editor code, template, fonts and browser compiler assets; Actions performs deployment builds.
+- Engine mirror: the static Cloudflare Worker `aztex-engine` serves the same public TeX engine files in hashed, compressed pieces. It has no code and receives no report or account data. The browser checks every piece and falls back to GitHub Pages.
 - Browser: IndexedDB local copies, Yjs/WebRTC peer editing, source comparisons, Git backup creation, WASM LaTeX compilation and PDF preview.
 - Owner's Cloudflare: thin OAuth broker, authenticated connection signaling, metadata-only membership checks and signed GitHub push notifications. The deployment uses only `SignalHub`; no central report/user database.
 - User's GitHub: private report source, attachments, history and Yjs recovery checkpoints. Browsers transfer these directly to GitHub using a user access token kept only in memory.
