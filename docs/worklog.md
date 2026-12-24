@@ -32,6 +32,8 @@ important decisions live. The former free-form log is preserved unchanged in
 - Released `498ed12`. Aztex now has one home page (recent reports as real PDF pictures, a searchable list, then upload and templates), six themes whose text contrast is tested, one tidy bar above the editor, and `@` mentions in the report chat. Phones get a phone layout instead of a shrunken desktop page.
 - Verified with the full test suite and the production bundle in a browser against a stand-in GitHub: six themes, three widths, signed in and out. Mentions between two real accounts and a physical phone are still unverified.
 - C4 review for the home page: no new container. Pictures of recent reports are kept in the browser's own storage, read from the reader's own preview branch when missing, and cleared at sign-out. Localization review: Aztex's Traditional Chinese is complete and Simplified Chinese no longer shows Traditional text (generated, not proofread by a native reader); no website or native app strings changed.
+- Released `29c89d4`. A report could not be opened in another browser after a text file had been created in the editor: its short id was saved in the backup but refused on opening. Both kinds of id are accepted now. A real backup that failed this way was checked read-only and is complete.
+- C4 review for this fix: no change to containers or data flow. Localization review: no new text.
 
 ## 2026-12-23 — Aztex documentation checkpoint
 
