@@ -29,6 +29,9 @@ important decisions live. The former free-form log is preserved unchanged in
 - Released `4eb93af`. Every error and warning in the Aztex problem list opens the file and line it is about, and one button repairs all of them: certain mistakes are corrected in the browser, the rest go to the reader's own AI, and the result is compiled on a copy before it is shown. Each change carries its reason and can be left out on its own; missing pictures get an upload button.
 - Verified with 21 deliberately broken reports compiled by the real engine and with the production bundle in a browser, using canned AI answers. The complete path with a real Gemini key is still unverified.
 - C4 review for the repair: no new container or data flow; the report text, problem list and file names go straight from the browser to the AI service the reader connected, as before. Localization review: new Aztex text ships in English and Traditional Chinese; no website or native app strings changed.
+- Released `498ed12`. Aztex now has one home page (recent reports as real PDF pictures, a searchable list, then upload and templates), six themes whose text contrast is tested, one tidy bar above the editor, and `@` mentions in the report chat. Phones get a phone layout instead of a shrunken desktop page.
+- Verified with the full test suite and the production bundle in a browser against a stand-in GitHub: six themes, three widths, signed in and out. Mentions between two real accounts and a physical phone are still unverified.
+- C4 review for the home page: no new container. Pictures of recent reports are kept in the browser's own storage, read from the reader's own preview branch when missing, and cleared at sign-out. Localization review: Aztex's Traditional Chinese is complete and Simplified Chinese no longer shows Traditional text (generated, not proofread by a native reader); no website or native app strings changed.
 
 ## 2026-12-23 — Aztex documentation checkpoint
 
