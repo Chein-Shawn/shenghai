@@ -36,6 +36,7 @@ important decisions live. The former free-form log is preserved unchanged in
 - C4 review for this fix: no change to containers or data flow. Localization review: no new text.
 - Released `639548a`. Edits now appear in the PDF while they are typed: 0.8 to 1.0 seconds after the last key in the 26-page physics template and 0.3 seconds in the one-page article, and a full compile of the physics template takes 1.3 to 1.6 seconds. Downloads are always fully compiled. The default TeX data shrank from 163 to 30 MB.
 - Those times come from the production bundle in one desktop browser on one Mac. Safari, Firefox, phones and the first visit to the live site are not measured yet. 1,781 front-end and 29 service tests pass.
+- Released `4732ea1` right after: the previous release could fail on the second full compile, because kept package files were read as part of the report and selected LuaLaTeX. All four templates, an uploaded report and a LuaLaTeX report now compile again after an edit.
 - C4 review for the live preview: added to the architecture entry; the static engine host serves two more public files, and no report data leaves the browser. Localization review: new Aztex text ships in English and Traditional Chinese, with generated Simplified Chinese.
 
 ## 2026-12-23 — Aztex documentation checkpoint
