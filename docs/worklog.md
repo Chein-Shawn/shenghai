@@ -38,6 +38,9 @@ important decisions live. The former free-form log is preserved unchanged in
 - Those times come from the production bundle in one desktop browser on one Mac. Safari, Firefox, phones and the first visit to the live site are not measured yet. 1,781 front-end and 29 service tests pass.
 - Released `4732ea1` right after: the previous release could fail on the second full compile, because kept package files were read as part of the report and selected LuaLaTeX. All four templates, an uploaded report and a LuaLaTeX report now compile again after an edit.
 - C4 review for the live preview: added to the architecture entry; the static engine host serves two more public files, and no report data leaves the browser. Localization review: new Aztex text ships in English and Traditional Chinese, with generated Simplified Chinese.
+- Released `4a1fec5`. Signing in, opening a report and the first compile now share one waiting design with real progress, and five short silent clips filmed in Aztex with a made-up report show what it does (Chinese and English, about 1 MB each, still pictures when the device asks for less motion or data). The About page is new: measured numbers, the clips, a readable comparison on phones, and when another tool suits better. The problem list reads only the last TeX run, so references solved in a later run are no longer reported.
+- Verified with 1,801 front-end tests and the production bundle in one desktop browser at two widths and in five colour schemes. Safari, Firefox and physical phones are not checked.
+- C4 review for the waiting screens: no change to containers or data flow; the clips are static files on this site. Localization review: new Aztex text ships in English and Traditional Chinese, with generated Simplified Chinese; no website or native app strings changed.
 
 ## 2026-12-23 — Aztex documentation checkpoint
 
