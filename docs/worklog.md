@@ -19,6 +19,12 @@ important decisions live. The former free-form log is preserved unchanged in
 
 ## Chronological Ledger
 
+## 2026-12-25 — Aztex README and source link
+
+- Released `ca6e062`. The About page now links to the source on GitHub in place of the source ZIP download, and the repository README describes how Aztex relates to TeXlyre, its architecture and how to deploy a copy.
+- Verified with the type check and the related tests; a static-only copy of the build compiled the article template twice in a browser, and the development server starts. The back-end steps in the README have not been followed on a fresh domain.
+- C4 review: no change to containers or data flow. Localization review: one Aztex label changed, in English and Traditional Chinese, with generated Simplified Chinese; no website or native app strings changed.
+
 ## 2026-12-24 — Aztex fixes for opening, deleting and PDF jumps
 
 - Released `b36bfe4`. A report whose setup was interrupted resumes at once instead of asking for a ten-minute wait, opening can be cancelled, and retrying can no longer place a sample report in someone's repository. Signing in shows a checking state instead of the template page.
