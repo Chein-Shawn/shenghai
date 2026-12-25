@@ -23,6 +23,7 @@ important decisions live. The former free-form log is preserved unchanged in
 
 - Released `ca6e062`. The About page now links to the source on GitHub in place of the source ZIP download, and the repository README describes how Aztex relates to TeXlyre, its architecture and how to deploy a copy.
 - Verified with the type check and the related tests; a static-only copy of the build compiled the article template twice in a browser, and the development server starts. The back-end steps in the README have not been followed on a fresh domain.
+- Released `dd7cf0d`. The text cursor was black in every theme and vanished on the dark ones; each theme now has its own cursor colour with a tested contrast, and collaborators' cursors have an edge that keeps dark or pale ones visible. Checked in a browser in all six themes; no new text.
 - C4 review: no change to containers or data flow. Localization review: one Aztex label changed, in English and Traditional Chinese, with generated Simplified Chinese; no website or native app strings changed.
 
 ## 2026-12-24 — Aztex fixes for opening, deleting and PDF jumps
